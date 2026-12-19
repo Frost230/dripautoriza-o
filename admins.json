@@ -1,7 +1,6 @@
-
 {
-  "admins": [
-    "silvaa_lenda",
-    "olliver2045judoca"
-  ]
+  "admins": {
+    "silvaa_lenda": "Developer",
+    "olliver2045judoca": "Developer"
+  }
 }
