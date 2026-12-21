@@ -4,6 +4,7 @@ admins = {
     "pxnQqNeYlQg": "Moderador",  # Noct7m
     "iluminador300": "Moderador",  # Right
     "kayrus999LyraHb": "Moderador",  # Kayrus999
+    "Avynerjuan2012": "Moderador",  # Bacon
     "olliver2045judoca": "Developer"  # frost230_0
 }
 
