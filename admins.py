@@ -7,6 +7,7 @@ admins = {
     "Avynerjuan2012": "Moderador",  # Bacon
     "Conta_desconhecid47": "Moderador",  # Clock
     "DarkDaTheChoice": "Moderador",  # Darkpcd
+    "MMV_HAckeR2": "Moderador",  # Vt
     "olliver2045judoca": "Developer"  # frost230_0
 }
 
