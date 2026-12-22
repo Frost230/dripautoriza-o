@@ -6,6 +6,7 @@ admins = {
     "kayrus999LyraHb": "Moderador",  # Kayrus999
     "Avynerjuan2012": "Moderador",  # Bacon
     "Conta_desconhecid47": "Moderador",  # Clock
+    "DarkDaTheChoice": "Moderador",  # Darkpcd
     "olliver2045judoca": "Developer"  # frost230_0
 }
 
